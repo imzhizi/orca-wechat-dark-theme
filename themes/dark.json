@@ -45,9 +45,8 @@
 
     "--text-link": "#a4d6ff",
     "--chat-user-message": "#1e5a3a",
-    "--chat-inline-code": "#302b26",
-    "--chat-inline-code-foreground": "#ffda9f",
-    "--chat-inline-code-border": "#79634b",
+    "--chat-inline-code": "#353535",
+    "--chat-inline-code-border": "#484848",
     "--chat-code-block": "#1e1e1e",
     "--chat-selection": "#385348",
     "--chat-selection-foreground": "#ffffff"

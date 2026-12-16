@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "wechat-dark",
   "name": "WeChat Dark",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "MIT",
   "description": "An unofficial dark theme for Orca inspired by WeChat chat colors.",
   "engines": {
