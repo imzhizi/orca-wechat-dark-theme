@@ -45,10 +45,10 @@
 
     "--text-link": "#a4d6ff",
     "--chat-user-message": "#1e5a3a",
-    "--chat-inline-code": "#303a35",
-    "--chat-inline-code-border": "#415449",
+    "--chat-inline-code": "#34413a",
+    "--chat-inline-code-border": "#3b4a42",
     "--chat-code-block": "#1e1e1e",
-    "--chat-selection": "#385348",
+    "--chat-selection": "#2f6f50",
     "--chat-selection-foreground": "#ffffff"
   }
 }

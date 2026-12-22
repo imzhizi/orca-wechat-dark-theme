@@ -2,11 +2,11 @@
   "manifestVersion": 2,
   "id": "wechat-dark",
   "name": "WeChat Dark",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "license": "MIT",
   "description": "An unofficial dark theme for Orca and its terminal inspired by WeChat colors.",
   "engines": {
-    "orca": ">=1.4.284"
+    "orca": ">=1.4.318"
   },
   "execution": "data",
   "contributes": {
