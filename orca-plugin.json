@@ -2,13 +2,36 @@
   "manifestVersion": 2,
   "id": "wechat-dark",
   "name": "WeChat Dark",
-  "version": "0.1.6",
+  "version": "1.0.0",
   "license": "MIT",
-  "description": "An unofficial dark theme for Orca and its terminal inspired by WeChat colors.",
+  "description": "WeChat Dark is an unofficial dark app and terminal theme bundle for Orca, inspired by WeChat's dark mode: a #1e1e1e canvas, WeChat-green accents and a matching green user bubble. Built for Orca 1.4.318 and later, it uses the upstream native chat fixes that give Markdown tables and fenced code inside your own messages their own opaque dark surface and keep text selection continuous across inline code. Bubble-specific tuning, a #34413a table header, a softer #3b4a42 inline code ring and a high-contrast #2f6f50 selection with white text, keeps everything readable inside the green bubble.",
+  "repository": "https://github.com/imzhizi/orca-wechat-dark-theme",
+  "homepage": "https://github.com/imzhizi/orca-wechat-dark-theme#readme",
   "engines": {
     "orca": ">=1.4.318"
   },
   "execution": "data",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "Orca in the WeChat Dark theme: a green user bubble with a table and a code block beside a matching dark terminal pane"
+  },
+  "screenshots": [
+    {
+      "path": "assets/bubble-table-code.png",
+      "alt": "A green user bubble holding a Markdown table and a fenced code block, each on its own opaque dark surface with a distinct table header",
+      "caption": "Tables and code keep their own dark surface inside the bubble"
+    },
+    {
+      "path": "assets/inline-code-selection.png",
+      "alt": "An agent reply where the selection highlight runs continuously across three inline code spans on two lines",
+      "caption": "Selection stays continuous across inline code"
+    },
+    {
+      "path": "assets/bubble-selection.png",
+      "alt": "Text selected inside the green user bubble, shown with a high-contrast selection colour and white text",
+      "caption": "High-contrast selection inside the green bubble"
+    }
+  ],
   "contributes": {
     "themes": [
       {
